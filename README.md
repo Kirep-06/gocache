@@ -47,7 +47,7 @@ go test -v -run='^TestGCComparison$' -count=1 .
 
 ## 生产落地
 
-`gocache` 已作为高清壁纸社区 **[WallFlow](https://wall.kirep.top)** 的 L1 进程内缓存（64 MiB）在线上生产环境运行，与 L2 Redis 7、L3 MySQL 8 组成三级缓存架构：
+`gocache` 已作为 UGC 图片社区 **[WallFlow](https://wall.kirep.top)** 的 L1 进程内缓存（64 MiB）在线上生产环境运行，与 L2 Redis 7、L3 MySQL 8 组成三级缓存架构：
 
 - 在 **2 核 2G 阿里云 ECS（7 容器共存 + 5 万壁纸数据）** 真机压测中，单张热点壁纸详情接口经 `gocache` 承接达到 **5,048 QPS（c=100，P50 16.07ms，P99 60.10ms，0 错误率）**，完全隔离 MySQL 读压。
 
